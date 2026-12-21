@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en-UG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kampala Robotics Challenge 2027 — Build • Code • Innovate • Compete</title>
+  <meta name="description" content="Kampala Robotics Challenge 2027 connects 50 secondary schools across Kampala, Wakiso and Mukono through hands-on coding, robotics and competition. Grand finale: 12 June 2027.">
+  <meta name="theme-color" content="#14213D">
+
+  <!-- Icons -->
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/brand/app-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Social sharing. Before launch, change og:image and og:url to absolute URLs on the live domain. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kampala Robotics Challenge 2027">
+  <meta property="og:description" content="50 schools. 1,000 learners. One challenge to build the future.">
+  <meta property="og:image" content="assets/brand/app-icon.png">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Brand typeface: Sora (Google Fonts, SIL Open Font License) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Mission icons, referenced below with <use href="#icon-…"> -->
+  <svg xmlns="http://www.w3.org/2000/svg" hidden>
+    <symbol id="icon-sense" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3a9 9 0 0 1 9 9M12 21a9 9 0 0 1-9-9M12 7a5 5 0 0 1 5 5M12 17a5 5 0 0 1-5-5"/></symbol>
+    <symbol id="icon-route" viewBox="0 0 24 24"><path d="M5 21v-6a4 4 0 0 1 4-4h6a4 4 0 0 0 4-4V3"/><path d="m16 6 3-3 3 3"/><circle cx="5" cy="21" r="1"/></symbol>
+    <symbol id="icon-supplies" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="1"/><path d="M8 6V3h8v3M12 10v6M9 13h6"/></symbol>
+    <symbol id="icon-magnet" viewBox="0 0 24 24"><path d="M6 3h4v8a2 2 0 0 0 4 0V3h4v8a6 6 0 0 1-12 0z"/><path d="M6 7h4M14 7h4"/></symbol>
+    <symbol id="icon-bottle" viewBox="0 0 24 24"><path d="M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3z"/><path d="M8 13h8"/></symbol>
+    <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announcement">
+    <span class="announcement__dot" aria-hidden="true"></span>
+    <span>THE 2027 EDITION</span>
+    <span class="announcement__sep" aria-hidden="true">/</span>
+    <span class="announcement__places">KAMPALA · WAKISO · MUKONO</span>
+    <a href="#dates">View key dates <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Kampala Robotics Challenge 2027, back to top">
+        <img src="assets/brand/logo-light.svg" alt="Kampala Robotics Challenge 2027" width="590" height="225">
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="#about">The challenge</a>
+        <a href="#missions">Missions</a>
+        <a href="#format">How it works</a>
+        <a href="#dates">Dates</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+
+      <a class="nav-cta" href="#schools">For schools <span aria-hidden="true">↗</span></a>
+
+      <button class="menu-button" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false" data-menu-button data-requires-js>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+      <a href="#about">The challenge</a>
+      <a href="#missions">Missions</a>
+      <a href="#format">How it works</a>
+      <a href="#dates">Dates</a>
+      <a href="#faq">FAQs</a>
+      <a href="#schools">For schools</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="container hero__layout">
+        <div class="hero__copy">
+          <p class="eyebrow">The next generation builds here</p>
+          <h1 id="hero-title">THE FUTURE<br>IS <em>BUILT.</em><br>NOT WAITED FOR.</h1>
+          <p class="hero__lead">A hands-on robotics and coding challenge bringing secondary school students together to build, programme and solve real-world problems.</p>
+          <div class="hero__actions">
+            <a class="button button--red" href="#about">Explore the challenge <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#dates">See the timeline <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero__places">KAMPALA <span aria-hidden="true">•</span> WAKISO <span aria-hidden="true">•</span> MUKONO <b>2027</b></p>
+        </div>
+
+        <div class="hero__visual">
+          <div class="orbit orbit--outer" aria-hidden="true"></div>
+          <div class="orbit" aria-hidden="true"></div>
+          <div class="orbit orbit--inner" aria-hidden="true"></div>
+
+          <figure class="robot-card">
+            <span class="robot-card__label" aria-hidden="true">ENGINEERING IN MOTION / 01</span>
+            <img src="assets/img/robot.svg" alt="Illustration of an educational wheeled robotics vehicle" width="580" height="470">
+            <figcaption class="robot-card__caption" aria-hidden="true"><span>BUILD_01</span><span>CODE_02</span><span>COMPETE_03</span></figcaption>
+          </figure>
+
+          <div class="stat-tag stat-tag--schools" aria-hidden="true">50 <small>SCHOOLS</small></div>
+          <div class="stat-tag stat-tag--students" aria-hidden="true">1,000 <small>STUDENTS</small></div>
+        </div>
+      </div>
+
+      <div class="container hero__bottom" aria-hidden="true">
+        <span>BUILD <b>•</b> CODE <b>•</b> INNOVATE <b>•</b> COMPETE</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+    </section>
+
+    <!-- Metrics -->
+    <section class="metrics" aria-label="Programme at a glance">
+      <dl class="container metrics__grid">
+        <div class="metric"><dt>Participating schools</dt><dd>50<span>+</span></dd></div>
+        <div class="metric"><dt>Student learners</dt><dd>1,000</dd></div>
+        <div class="metric"><dt>Districts in focus</dt><dd>3</dd></div>
+        <div class="metric">
+          <dt>Grand finale · 2027 <span class="metric__countdown" data-countdown="2027-06-12T09:00:00+03:00"></span></dt>
+          <dd><time datetime="2027-06-12">12 JUN</time></dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- 01 About -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div>
+          <p class="kicker">01 / About the challenge</p>
+          <h2 id="about-title">NOT JUST A<br>COMPETITION.<br><em>A LAUNCHPAD.</em></h2>
+        </div>
+        <div class="about__content">
+          <p class="about__lead">Kampala Robotics Challenge is where curiosity becomes capability.</p>
+          <p>From the first line of code to the final robot run, students learn by doing. Across 50 secondary schools in Kampala, Wakiso and Mukono, learners work in teams to design, build, test and improve robots that tackle practical missions inspired by real-world needs.</p>
+          <p>The programme brings girls and boys together through accessible engineering, mentorship, school robotics clubs and a culminating competition.</p>
+          <ul class="pill-row" aria-label="What students develop">
+            <li>HANDS-ON STEM</li>
+            <li>TEAMWORK</li>
+            <li>PROBLEM-SOLVING</li>
+            <li>CREATIVITY</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Districts -->
+    <section class="districts" aria-labelledby="districts-title">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="kicker">Three districts. One challenge.</p>
+            <h2 id="districts-title">BUILT FOR <em>GREATER KAMPALA.</em></h2>
+          </div>
+          <p>50 schools across the metro area.</p>
+        </div>
+        <div class="districts__grid">
+          <article class="district">
+            <span class="district__index">01 / DISTRICT</span>
+            <h3>KAMPALA</h3>
+            <strong class="district__count">15</strong>
+            <span class="district__unit">SCHOOLS</span>
+          </article>
+          <article class="district">
+            <span class="district__index">02 / DISTRICT</span>
+            <h3>WAKISO</h3>
+            <strong class="district__count">20</strong>
+            <span class="district__unit">SCHOOLS</span>
+          </article>
+          <article class="district">
+            <span class="district__index">03 / DISTRICT</span>
+            <h3>MUKONO</h3>
+            <strong class="district__count">15</strong>
+            <span class="district__unit">SCHOOLS</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Missions -->
+    <section id="missions" class="section missions" aria-labelledby="missions-title">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="kicker">02 / The robotics missions</p>
+            <h2 id="missions-title">REAL PROBLEMS.<br><em>REAL ENGINEERING.</em></h2>
+          </div>
+          <p>Six missions. Different skills. One goal: turn code and creativity into working solutions.</p>
+        </div>
+
+        <div class="missions__filters" role="group" aria-label="Filter missions by skill" data-requires-js>
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All missions <span class="filter__count">06</span></button>
+          <button class="filter" type="button" data-filter="sensing" aria-pressed="false">Sensing</button>
+          <button class="filter" type="button" data-filter="navigation" aria-pressed="false">Navigation</button>
+          <button class="filter" type="button" data-filter="handling" aria-pressed="false">Object handling</button>
+        </div>
+        <p class="visually-hidden" aria-live="polite" data-filter-status></p>
+
+        <div class="missions__grid">
+          <article class="mission" data-type="sensing">
+            <span class="mission__num">MISSION / 01</span>
+            <svg class="icon" aria-hidden="true"><use href="#icon-sense"/></svg>
+            <h3>HAZARDOUS<br>MATERIAL DETECTION</h3>
+            <p>Follow a path, identify colour-coded hazards and trigger the right alert.</p>
+            <span class="mission__skill">COLOUR &amp; LINE SENSING</span>
+          </article>
+          <article class="mission" data-type="navigation">
+            <span class="mission__num">MISSION / 02</span>
+            <svg class="icon" aria-hidden="true"><use href="#icon-route"/></svg>
+            <h3>OPERATION<br>SAFE PASSAGE</h3>
+            <p>Steer through obstacles and return safely without a collision.</p>
+            <span class="mission__skill">OBSTACLE AVOIDANCE</span>
+          </article>
+          <article class="mission" data-type="handling">
+            <span class="mission__num">MISSION / 03</span>
+            <svg class="icon" aria-hidden="true"><use href="#icon-supplies"/></svg>
+            <h3>ORGANIZING<br>MEDICAL SUPPLIES</h3>
+            <p>Sort materials into their correct destinations using robotic movement.</p>
+            <span class="mission__skill">OBJECT SORTING</span>
+          </article>
+          <article class="mission" data-type="sensing">
+            <span class="mission__num">MISSION / 04</span>
+            <svg class="icon" aria-hidden="true"><use href="#icon-magnet"/></svg>
+            <h3>LANDMINE<br>LOCATOR</h3>
+            <p>Detect simulated buried markers and send a clear warning signal.</p>
+            <span class="mission__skill">MAGNETIC DETECTION</span>
+          </article>
+          <article class="mission" data-type="handling">
+            <span class="mission__num">MISSION / 05</span>
+            <svg class="icon" aria-hidden="true"><use href="#icon-bottle"/></svg>
+            <h3>SUPPLY CHAIN:<br>WATER BOTTLES</h3>
+            <p>Locate, move and deliver a water bottle to the designated area.</p>
+            <span class="mission__skill">DELIVERY &amp; PRECISION</span>
+          </article>
+          <article class="mission" data-type="navigation">
+            <span class="mission__num">MISSION / 06</span>
+            <svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg>
+            <h3>RAPID<br>RESPONSE ALERT</h3>
+            <p>Race down the course, navigate a turn and return with speed and control.</p>
+            <span class="mission__skill">SPEED &amp; RELIABILITY</span>
+          </article>
+        </div>
+
+        <p class="missions__note">The competition includes remotely controlled (RC) and autonomous (AUTO) categories. Final technical regulations are published in the competition guide.</p>
+      </div>
+    </section>
+
+    <!-- 03 How it works -->
+    <section id="format" class="section format" aria-labelledby="format-title">
+      <div class="container format__grid">
+        <div>
+          <p class="kicker kicker--light">03 / How it works</p>
+          <h2 id="format-title">FROM FIRST<br>CODE TO<br><em>FINAL RUN.</em></h2>
+          <p class="format__intro">The challenge is more than a single event. Every school participates in a practical programme designed to build capability and confidence.</p>
+          <a class="button button--outline" href="assets/docs/KRC-2027-Concept-Note.pdf" target="_blank" rel="noopener">
+            <span>Read programme concept <span class="file-meta">PDF · 175 KB</span><span class="visually-hidden"> (opens in a new tab)</span></span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <ol class="steps">
+          <li class="step"><div><h3>TRAIN THE TRAINERS</h3><p>Twenty master trainers complete a practical five-day robotics bootcamp in February.</p></div></li>
+          <li class="step"><div><h3>PREPARE THE SCHOOLS</h3><p>Two teachers per school learn to support robotics clubs and student teams.</p></div></li>
+          <li class="step"><div><h3>BUILD &amp; PROGRAMME</h3><p>Students use reusable robotics kits to test sensors, code movement and practice missions.</p></div></li>
+          <li class="step"><div><h3>COMPETE LOCALLY</h3><p>Schools take part in the Kampala, Wakiso and Mukono district qualifiers.</p></div></li>
+          <li class="step"><div><h3>THE GRAND FINALE</h3><p>Twenty finalist schools meet on 12 June 2027 to showcase their work and compete.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 04 Key dates. data-start / data-end drive the "Happening now" / "Up next" badge in js/main.js. -->
+    <section id="dates" class="section dates" aria-labelledby="dates-title">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="kicker">04 / Key dates</p>
+            <h2 id="dates-title">MARK YOUR<br><em>CALENDAR.</em></h2>
+          </div>
+          <p>From classrooms to competition day, every stage builds toward the final challenge.</p>
+        </div>
+        <ol class="timeline">
+          <li class="timeline__row" data-start="2027-01-01" data-end="2027-01-31">
+            <time class="timeline__date" datetime="2027-01">JAN 2027</time>
+            <div><strong>School onboarding &amp; preparation</strong><p>School engagement and programme setup.</p></div>
+            <span class="timeline__tag">PREPARE</span>
+          </li>
+          <li class="timeline__row" data-start="2027-02-22" data-end="2027-02-26">
+            <time class="timeline__date" datetime="2027-02-22">22—26 FEB</time>
+            <div><strong>Training of Trainers</strong><p>Five-day robotics training for 20 master trainers.</p></div>
+            <span class="timeline__tag">TRAIN</span>
+          </li>
+          <li class="timeline__row" data-start="2027-03-01" data-end="2027-04-30">
+            <time class="timeline__date" datetime="2027-03">MAR—APR</time>
+            <div><strong>Teacher workshops &amp; robotics clubs</strong><p>Training 100 teachers and preparing student teams.</p></div>
+            <span class="timeline__tag">BUILD</span>
+          </li>
+          <li class="timeline__row" data-start="2027-05-01" data-end="2027-06-11">
+            <time class="timeline__date" datetime="2027-05">MAY—JUN</time>
+            <div><strong>District qualifiers</strong><p>Kampala, Wakiso and Mukono school competitions.</p></div>
+            <span class="timeline__tag">QUALIFY</span>
+          </li>
+          <li class="timeline__row timeline__row--finale" data-start="2027-06-12" data-end="2027-06-12">
+            <time class="timeline__date" datetime="2027-06-12">12 JUN 2027</time>
+            <div><strong>Kampala Robotics Challenge Grand Finale</strong><p>Saturday · 20 finalist schools · Kampala metropolitan area.</p></div>
+            <span class="timeline__tag">FINALE <span aria-hidden="true">★</span></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 05 For schools -->
+    <section id="schools" class="section schools" aria-labelledby="schools-title">
+      <div class="container schools__layout">
+        <div>
+          <p class="kicker kicker--white">05 / For schools</p>
+          <h2 id="schools-title">YOUR SCHOOL.<br>YOUR TEAM.<br><em>YOUR MOMENT.</em></h2>
+          <p class="schools__intro">Fifty secondary schools across Kampala, Wakiso and Mukono are part of the 2027 challenge. Teams bring together students with interests in coding, electronics, design, testing and problem-solving.</p>
+          <dl class="school-facts">
+            <div><dt>STUDENTS PER SCHOOL</dt><dd>20</dd></div>
+            <div><dt>ROBOTICS KITS PER SCHOOL</dt><dd>3</dd></div>
+            <div><dt>TEACHERS PER SCHOOL</dt><dd>2</dd></div>
+          </dl>
+        </div>
+
+        <div class="school-panel">
+          <span class="school-panel__overline">PARTICIPATION</span>
+          <h3>GET READY TO BUILD.</h3>
+          <p>Schools participate through structured robotics learning, practical preparation, district qualifiers and the grand finale.</p>
+          <ul class="checklist">
+            <li>Secondary schools in Kampala, Wakiso and Mukono</li>
+            <li>Boys and girls, with at least 50% girls across the programme</li>
+            <li>Teacher-supported school robotics teams</li>
+            <li>Shared scoring standards across the challenge</li>
+          </ul>
+          <div class="notice" role="note">
+            <strong>Registration details</strong>
+            <p>The official application route and school onboarding instructions will be announced here. No application form is live yet.</p>
+          </div>
+          <a class="button button--red button--block" href="assets/docs/KRC-2027-Concept-Note.pdf" target="_blank" rel="noopener">
+            <span>Download concept note <span class="file-meta">PDF · 175 KB</span><span class="visually-hidden"> (opens in a new tab)</span></span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 FAQ -->
+    <section id="faq" class="section faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div>
+          <p class="kicker">06 / Good to know</p>
+          <h2 id="faq-title">QUESTIONS?<br><em>ANSWERS.</em></h2>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>Who can take part?</summary>
+            <p>The 2027 programme is for secondary schools in Kampala, Wakiso and Mukono. It welcomes both girls and boys, including learners new to robotics.</p>
+          </details>
+          <details>
+            <summary>Do students need robotics experience?</summary>
+            <p>No. Students learn through teacher-supported clubs and practical activities. Both remotely controlled and autonomous robots are included in the competition structure.</p>
+          </details>
+          <details>
+            <summary>Will participating schools receive kits?</summary>
+            <p>The programme includes three reusable educational robotics kits for each of the 50 participating schools.</p>
+          </details>
+          <details>
+            <summary>Where will the finale take place?</summary>
+            <p>The grand finale is scheduled for Saturday, 12 June 2027 in the Kampala metropolitan area. The specific venue will be announced.</p>
+          </details>
+          <details>
+            <summary>When will school registration open?</summary>
+            <p>Application instructions and deadlines will be published on this website when registration opens.</p>
+          </details>
+          <details>
+            <summary>Where are the official competition rules?</summary>
+            <p>The technical competition guide is undergoing final technical validation. The current reference draft is available below.</p>
+            <a class="faq__link" href="assets/docs/KRC-2027-Competition-Guide-Technical-Draft.pdf" target="_blank" rel="noopener">View technical reference draft <span class="file-meta">PDF · 199 KB</span><span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="end-cta" aria-labelledby="end-title">
+      <div class="container">
+        <p class="kicker kicker--dark">Kampala Robotics Challenge 2027</p>
+        <h2 id="end-title">THE FUTURE<br><em>STARTS WITH A BUILD.</em></h2>
+        <p>50 schools. 1,000 students. New ideas made real.</p>
+        <a class="button button--dark" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <a href="#top" aria-label="Kampala Robotics Challenge 2027, back to top">
+        <img src="assets/brand/logo-dark.svg" alt="Kampala Robotics Challenge 2027" width="590" height="225" loading="lazy">
+      </a>
+      <p class="footer__tagline">BUILD • CODE • INNOVATE • COMPETE</p>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2027 Kampala Robotics Challenge. All rights reserved.</span>
+      <span>KAMPALA · WAKISO · MUKONO</span>
+      <a href="assets/docs/KRC-2027-Concept-Note.pdf" target="_blank" rel="noopener">Programme concept<span class="visually-hidden"> (PDF, opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>

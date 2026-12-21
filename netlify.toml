@@ -1,0 +1,9 @@
+# Netlify settings: publish the static site in WEBSITE/ (no build step).
+[build]
+  publish = "WEBSITE"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

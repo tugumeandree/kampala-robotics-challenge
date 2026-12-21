@@ -1,0 +1,62 @@
+/*
+ * Design tokens: KRC 2027 Brand Guide v1.0
+ * Change brand values here only; every other stylesheet reads these.
+ */
+:root {
+  /* Brand palette (brand guide, "Colour and type") */
+  --night-navy: #14213D;
+  --crane-red: #D7263D;
+  --crown-gold: #FFC233;
+  --gold-deep: #E8A200;
+  --coral: #FF4D5E;            /* reversed (navy background) use only */
+  --paper: #FBF7EE;
+
+  /* Supporting neutrals derived from the palette */
+  --red-hover: #AA1E31;
+  --sand: #ECECE5;
+  --card: #F0EEE9;
+  --card-border: #E1DFD7;
+  --notice: #F0E9D8;
+  --muted: #5B6370;            /* 5.6:1 on paper */
+  --line: #D4D5D3;
+  --on-navy-muted: #C3C9D2;
+  --on-red-muted: #FFE7E9;
+
+  /* Semantic roles */
+  --bg: var(--paper);
+  --text: var(--night-navy);
+  --accent: var(--crane-red);
+  --focus: var(--crown-gold);
+
+  /* Type: Sora ExtraBold for headlines, Sora Regular for body */
+  --font: "Sora", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fw-regular: 400;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  --fs-label: 11px;            /* letter-spaced caps labels: smallest size used */
+  --fs-small: 13px;
+  --fs-body: 15px;
+  --fs-lead: 22px;
+  --fs-h2: clamp(40px, 4.5vw, 66px);
+
+  --tracking-label: 0.14em;
+  --tracking-tight: -0.06em;
+
+  /* Layout */
+  --container: 1180px;
+  --gutter: 32px;
+  --header-h: 88px;
+  --section-pad: 115px;
+
+  --ease: 0.2s ease;
+}
+
+@media (max-width: 780px) {
+  :root {
+    --gutter: 18px;
+    --header-h: 76px;
+    --section-pad: 78px;
+  }
+}

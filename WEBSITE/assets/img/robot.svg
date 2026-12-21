@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 470" width="580" height="470" fill="none"><title>Educational wheeled robotics vehicle</title><ellipse cx="296" cy="415" rx="202" ry="22" fill="#071429" opacity=".3"/>
+<path d="M131 288L232 215L396 229L466 297L363 343L181 334L131 288Z" fill="#E8A200" stroke="#14213D" stroke-width="8"/>
+<path d="M172 250L249 197L400 205L445 258L362 291L218 284L172 250Z" fill="#FFC233" stroke="#14213D" stroke-width="8"/>
+<path d="M239 196L270 112L393 113L405 204" fill="#D7263D" stroke="#14213D" stroke-width="9" stroke-linejoin="round"/>
+<path d="M279 130L373 130L369 175L279 174Z" fill="#14213D"/>
+<circle cx="304" cy="151" r="10" fill="#FFC233"/>
+<circle cx="345" cy="151" r="10" fill="#D7263D"/>
+<path d="M335 113L336 74" stroke="#14213D" stroke-width="8"/>
+<circle cx="336" cy="63" r="14" fill="#FFC233" stroke="#14213D" stroke-width="7"/>
+<path d="M389 210L433 160L472 192" stroke="#14213D" stroke-width="14" stroke-linecap="round"/>
+<path d="M472 191L498 164" stroke="#14213D" stroke-width="12" stroke-linecap="round"/>
+<path d="M466 180L497 208" stroke="#14213D" stroke-width="12" stroke-linecap="round"/>
+<circle cx="193" cy="338" r="57" fill="#14213D" stroke="#FCF7ED" stroke-width="7"/>
+<circle cx="193" cy="338" r="26" fill="#D7263D" stroke="#FCF7ED" stroke-width="6"/>
+<circle cx="391" cy="342" r="57" fill="#14213D" stroke="#FCF7ED" stroke-width="7"/>
+<circle cx="391" cy="342" r="26" fill="#D7263D" stroke="#FCF7ED" stroke-width="6"/>
+<path d="M220 284L348 298" stroke="#14213D" stroke-width="9" stroke-linecap="round"/>
+<path d="M209 234L273 235" stroke="#FCF7ED" stroke-width="10" stroke-linecap="round"/>
+<path d="M102 200L124 200M113 189L113 211M493 104L515 104M504 93L504 115" stroke="#FFC233" stroke-width="5" stroke-linecap="round"/>
+<circle cx="94" cy="114" r="10" stroke="#D7263D" stroke-width="5"/>
+<circle cx="490" cy="268" r="8" fill="#FFC233"/>
+</svg>

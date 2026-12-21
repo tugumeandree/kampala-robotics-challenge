@@ -1,0 +1,12 @@
+{
+  "name": "Kampala Robotics Challenge 2027",
+  "short_name": "KRC 2027",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FBF7EE",
+  "theme_color": "#14213D",
+  "icons": [
+    { "src": "assets/brand/app-icon.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/brand/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
