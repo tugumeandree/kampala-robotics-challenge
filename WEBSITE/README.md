@@ -46,6 +46,7 @@ Load the CSS files in the order shown in `index.html`. Each file depends only on
 | Key dates | The `timeline` list in `index.html`. Keep `data-start` / `data-end` (YYYY-MM-DD) in step with the visible text: they drive the "Happening now" / "Up next" badge. |
 | The finale date or countdown | `data-countdown` on the metric in `index.html`, plus the copy that mentions 12 June |
 | A mission | Its `<article class="mission">` in `index.html`. `data-type` (`sensing`, `navigation`, `handling`) controls which filter shows it. |
+| The registration form | The `register` section in `index.html`. It embeds a Google Form: replace both form URLs (the `iframe` and the "Open it in Google Forms" link). Change the height on the `iframe` and in `css/sections.css` if the form gets longer. |
 | A PDF | Replace the file in `assets/docs/` and update the "PDF · size" label next to its links |
 
 ## Behaviour without JavaScript
@@ -67,10 +68,10 @@ The full guide is in `../docs/KRC-2027-Brand-Guide.pdf`. It is kept outside this
 
 - [ ] Change `og:image` (and add `og:url`) in `index.html` to absolute URLs on the live domain. Social networks ignore relative image paths.
 - [ ] Confirm the exact finale venue. The site currently says "Kampala metropolitan area" only.
-- [ ] Confirm the official school registration process and publication date. No fake or nonfunctional registration form is shown.
+- [x] School registration: the official Google Form is embedded in the Register section.
 - [ ] Confirm school participation, school allocations, dates and kit delivery commitments before final publication.
 - [ ] Get technical committee sign-off on competition rules. The linked guide is clearly labelled a technical *draft*.
-- [ ] Set an official organisation email or registration URL when available, and replace the registration notice with a working workflow.
-- [ ] Add a privacy notice and consent process before collecting personal information, especially about minors.
+- [ ] Set an official organisation email for registration questions.
+- [ ] The registration form collects personal contact details: add a privacy notice explaining how they are used, especially any information about minors.
 - [ ] Show partner logos only after written agreement, and separate from the KRC logo.
 - [ ] The public site makes no United Nations endorsement claim. Keep it that way.

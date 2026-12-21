@@ -915,6 +915,78 @@
   }
 }
 
+/* ---------- Registration ---------- */
+.register {
+  background: var(--sand);
+}
+
+.register__layout {
+  display: grid;
+  grid-template-columns: 38fr 62fr;
+  gap: 55px;
+  align-items: start;
+}
+
+/* Heading stays in view while the long form scrolls past */
+.register__intro {
+  position: sticky;
+  top: calc(var(--header-h) + 32px);
+}
+
+.register__intro > p:not(.kicker) {
+  max-width: 400px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.register__fallback {
+  margin-top: 24px;
+}
+
+.register__fallback a {
+  font-weight: var(--fw-bold);
+  color: var(--crane-red);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.register__form {
+  background: #fff;
+  border: 1px solid var(--card-border);
+  border-top: 4px solid var(--crane-red);
+}
+
+.register__form iframe {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  border: 0;
+}
+
+@media (max-width: 1020px) {
+  .register__layout {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 780px) {
+  .register__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .register__intro {
+    position: static;
+  }
+
+  /* Google Forms grows taller at narrow widths; give it room so the page,
+     not the frame, does the scrolling */
+  .register__form iframe {
+    height: 3900px;
+  }
+}
+
 /* ---------- FAQ ---------- */
 .faq__grid {
   display: grid;
@@ -973,6 +1045,12 @@
   color: var(--crane-red);
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.faq__link--inline {
+  display: inline;
+  margin: 0;
+  font-size: inherit;
 }
 
 @media (max-width: 780px) {
